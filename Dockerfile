@@ -6,7 +6,7 @@ FROM ghcr.io/gleam-lang/gleam:v1.18.1-erlang-alpine@sha256:7c82e4a284b7c05c26eac
 
 FROM oven/bun:${BUN_VERSION}@sha256:da816670775f4c2b4e990b6b1847cf5540dcdc721a42033dd331ce7a88ba6a3b AS bun
 
-FROM erlang:29.1.2.0-alpine@sha256:0ac9b63db11be156be4e2834546e44aa0d7446aaffb05fedd4aea8c5a33ad998 AS build
+FROM erlang:29.1.3.0-alpine@sha256:3dafa493351d5cb1dba578c0b49219902a665c56e0b4a86ea6b08779902b1a5d AS build
 ARG BUN_VERSION
 COPY --from=gleam /bin/gleam /bin/gleam
 COPY --from=bun /usr/local/bin/bun /usr/local/bin/bun
@@ -29,7 +29,7 @@ WORKDIR /source
 RUN gleam export erlang-shipment \
   && escript packaging/erlang_shipment/finalize.escript build/erlang-shipment
 
-FROM erlang:29.1.2.0-alpine@sha256:0ac9b63db11be156be4e2834546e44aa0d7446aaffb05fedd4aea8c5a33ad998 AS runtime
+FROM erlang:29.1.3.0-alpine@sha256:3dafa493351d5cb1dba578c0b49219902a665c56e0b4a86ea6b08779902b1a5d AS runtime
 RUN apk add --no-cache \
       ca-certificates=20261020-r0 \
       libcrypto3=3.5.9-r1 \

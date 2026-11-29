@@ -25,7 +25,7 @@ jobs:
       - name: Install Gleam and Erlang
         uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
         with:
-          otp-version: "29.1.2"
+          otp-version: "29.1.3"
           gleam-version: "v1.19.2"
           rebar3-version: "3"
       - name: Download dependencies
