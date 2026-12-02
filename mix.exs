@@ -32,7 +32,7 @@ defmodule Notify.MixProject do
 
   defp deps do
     [
-      {:argus, "== 1.0.4"},
+      {:argus, "== 2.0.0"},
       {:beecrypt, "== 0.4.0"},
       {:gleam_crypto, "== 1.6.0"},
       {:gleam_erlang, "== 1.3.0"},
