@@ -39,7 +39,7 @@ defmodule Notify.MixProject do
       {:gleam_http, "== 4.5.0"},
       {:gleam_json, "== 3.1.0"},
       {:gleam_otp, "== 1.3.0"},
-      {:gleam_stdlib, "== 1.2.0"},
+      {:gleam_stdlib, "== 1.3.0"},
       # The Hex package is named hpack_erl, but it publishes the :hpack OTP app.
       {:hpack_erl, "== 0.3.0", app: false, override: true},
       # Native builds resolve the same immutable repository revision as Gleam.
