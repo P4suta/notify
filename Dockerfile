@@ -32,9 +32,9 @@ RUN gleam export erlang-shipment \
 FROM erlang:29.1.3.0-alpine@sha256:3dafa493351d5cb1dba578c0b49219902a665c56e0b4a86ea6b08779902b1a5d AS runtime
 RUN apk add --no-cache \
       ca-certificates=20261020-r0 \
-      libcrypto3=3.5.9-r1 \
+      libcrypto3=3.5.10-r0 \
       libgcc=15.2.0-r5 \
-      libssl3=3.5.9-r1 \
+      libssl3=3.5.10-r0 \
       libstdc++=15.2.0-r5 \
       musl=1.2.6-r3 \
       musl-utils=1.2.6-r3 \
