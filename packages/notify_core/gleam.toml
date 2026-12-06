@@ -8,7 +8,7 @@ gleam_stdlib = ">= 1.0.0 and < 2.0.0"
 gleam_json = ">= 3.1.0 and < 4.0.0"
 
 [dev-dependencies]
-birdie = ">= 1.5.4 and < 2.0.0"
+birdie = ">= 1.5.4 and < 3.0.0"
 gleeunit = ">= 1.9.0 and < 2.0.0"
 gleam_mutants = { git = "https://github.com:443/P4suta/gleam-mutants.git", ref = "21f2798f5b7eaebe6cdbb2067f38e35dac2b6b1d" }
 qcheck = ">= 1.0.4 and < 2.0.0"
